@@ -1,0 +1,40 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+sqlalchemy==2.0.36
+alembic==1.14.0
+aiosqlite==0.20.0
+greenlet==3.1.1
+
+# Data
+yfinance==0.2.49
+pandas==2.2.3
+numpy==2.1.3
+requests==2.32.3
+
+# AI / Orchestration
+langgraph==0.2.60
+langchain==0.3.12
+langchain-openai==0.2.12
+langchain-anthropic==0.3.0
+openai==1.57.2
+
+# Sentiment
+praw==7.8.1
+vaderSentiment==3.3.2
+newsapi-python==0.2.7
+
+# Scheduling
+apscheduler==3.10.4
+
+# Utils
+python-dotenv==1.0.1
+httpx==0.27.2
+tenacity==9.0.0
+ruff==0.8.4
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+httpx==0.27.2
